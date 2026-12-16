@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mapa Goiás</title>
+<meta name="description" content="Mapa de Goiás com busca por quadra e lote, caminho pelas ruas e uso sem internet.">
+<meta name="theme-color" content="#0B3A8C">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="js/lib/maplibre/maplibre-gl.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="mapa" aria-label="Mapa de Goiás"></main>
+
+<header id="topo">
+  <form id="busca" role="search">
+    <label class="sr" for="q">Buscar endereço ou lugar</label>
+    <input id="q" type="search" placeholder="Rua, quadra, lote ou lugar" autocomplete="off" enterkeyhint="search">
+    <button type="button" class="b-x" data-a="limpaBusca" data-i="x" aria-label="Limpar"></button>
+    <button class="b-ir" data-i="busca" aria-label="Buscar"></button>
+  </form>
+  <div id="cats" role="group" aria-label="Mostrar lugares no mapa"></div>
+  <div id="res" aria-live="polite"></div>
+  <p id="semrede"><span data-i="semSinal"></span>Sem internet</p>
+</header>
+
+<div id="baixo">
+  <div id="botoes">
+    <button id="sat" data-a="sat" data-i="chapa"><span>Satélite</span></button>
+    <div>
+      <button class="rd" data-a="menu" data-i="lista" aria-label="Menu" title="Menu"></button>
+      <button class="rd" data-a="gps" data-i="gps" aria-label="Minha localização" title="Minha localização"></button>
+      <div class="zoom"><button data-a="zoom" data-v="1" data-i="mais" aria-label="Aproximar"></button><button data-a="zoom" data-v="-1" data-i="menos" aria-label="Afastar"></button></div>
+    </div>
+  </div>
+  <small id="fontes"></small>
+  <section id="pe" aria-label="Lugar escolhido" hidden></section>
+</div>
+
+<dialog id="jan"></dialog>
+<p id="aviso" role="status"></p>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

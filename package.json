@@ -1,0 +1,6 @@
+{
+  "name": "mapa-goias",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test testes/geo.test.js" }
+}

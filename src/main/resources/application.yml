@@ -1,0 +1,34 @@
+spring:
+  main:
+    banner-mode: off
+  threads:
+    virtual:
+      enabled: true
+  jackson:
+    default-property-inclusion: non_null
+  mvc:
+    problemdetails:
+      enabled: true          # erros no formato { "detail": "..." }
+
+server:
+  port: ${PORT:8090}
+  address: ${ENDERECO:127.0.0.1}   # só este computador; 0.0.0.0 abre para a rede
+  mime-mappings:
+    webmanifest: application/manifest+json
+    mjs: text/javascript
+  compression:
+    enabled: true
+    mime-types: application/json,text/html,text/css,text/javascript
+    min-response-size: 1024
+
+mapa:
+  enderecos: ${ENDERECOS:dados/goias.bin}   # endereços de Goiás (IBGE, Censo 2022)
+  lugares: ${LUGARES:dados/lugares.bin}     # lugares conhecidos e ruas novas (OpenStreetMap, Overture Maps)
+  ruas: ${RUAS:dados/ruas.bin}              # malha de ruas para achar o caminho
+  cidades: ${CIDADES:Goiânia,Trindade}      # vêm primeiro quando a cidade não é digitada
+  contato: ${CONTATO:}                      # o OpenStreetMap pede um contato de quem usa a busca dele
+  offline:
+    ativo: ${OFFLINE:true}
+    lista: ${OFFLINE_LISTA:https://build-metadata.protomaps.dev/builds.json}
+    origem: ${OFFLINE_ORIGEM:https://build.protomaps.com/}
+    pasta: ${OFFLINE_PASTA:${java.io.tmpdir}/mapa-goias}

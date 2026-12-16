@@ -1,0 +1,26 @@
+goias.bin    Cadastro Nacional de Endereços para Fins Estatísticos, Censo Demográfico 2022. Fonte: IBGE.
+             Arquivo original: 52_GO.zip, em ftp.ibge.gov.br. Transformado por GeraEnderecos.java.
+             Não contém nomes de moradores nem de empresas.
+
+lugares.bin  © colaboradores do OpenStreetMap. Licença ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+             https://www.openstreetmap.org/copyright. Transformado por GeraLugares.java.
+             Estabelecimentos de referência de Goiânia e Trindade: IBGE, mesmo cadastro de cima
+             (5208707_GOIÂNIA.zip e 5221403_TRINDADE.zip). Escritórios e consultórios ficam de fora.
+             Lugares e números de casa do mês: Overture Maps Foundation, versão 2026-11-18.0 (Meta, Microsoft, Foursquare e outros),
+             licença CDLA Permissive 2.0. https://overturemaps.org  Baixado por dados/baixar-overture.py; profissionais e consultórios ficam de fora.
+
+Ícones dos tipos de lugar no mapa (js/base.js): Organic Maps, licença Apache 2.0.
+             https://github.com/organicmaps/organicmaps
+
+ruas.bin     Ruas e estradas de Goiás: Overture Maps Foundation, versão 2026-11-18.0, com dados do OpenStreetMap.
+             © colaboradores do OpenStreetMap, licença ODbL 1.0. https://www.openstreetmap.org/copyright
+             Baixado e transformado por dados/baixar-ruas.py.
+
+Mapa de fundo com internet: OpenFreeMap (https://openfreemap.org), desenho OpenMapTiles, dados © OpenStreetMap.
+Mapa de fundo sem internet: Protomaps (https://protomaps.com), dados © OpenStreetMap, ODbL 1.0.
+Imagens de satélite: Esri, Maxar, Earthstar Geographics. Uso sujeito aos termos da Esri; nada é guardado neste projeto.
+Busca fora da base: Nominatim, do OpenStreetMap (https://operations.osmfoundation.org/policies/nominatim/).
+
+Bibliotecas em src/main/resources/static/js/lib/, cada uma com a licença na própria pasta:
+             MapLibre GL JS, PMTiles, Terra Draw e desenho e letras do Protomaps (Noto Sans, OFL).
+gpx-1.1.xsd  (só nos testes) esquema oficial do GPX, TopoGrafix.
